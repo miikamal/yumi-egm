@@ -17,7 +17,7 @@ MODULE Module1
     !
     ! Change this value manually and RESTART the RAPID program.
     ! ----------------------------
-    VAR num egm_mode := 2;
+    VAR num egm_mode := 1;
 
     ! Joint convergence window (deg)
     LOCAL CONST egm_minmax egm_condition_orient := [-0.1, 0.1];
@@ -44,7 +44,7 @@ MODULE Module1
             TPWrite "EGM INIT: JOINT mode";
             EGMSetupUC ROB_R, egm_id, "default", "ROB_R",
                        \Joint,
-                       \CommTimeout:=2.0;
+                       \CommTimeout:=10.0;
         ELSE
             TPWrite "EGM INIT: POSE mode";
             EGMSetupUC ROB_R, egm_id, "default", "ROB_R",
@@ -93,13 +93,13 @@ MODULE Module1
                             \LpFilter:=100
                             \SampleRate:=4
                             \MaxPosDeviation:=1000
-                            \MaxSpeedDeviation:=1000;
+                            \MaxSpeedDeviation:=10;
 
                 TPWrite "EGM (JOINT): waiting for Python client...";
 
                 EGMRunJoint egm_id, EGM_STOP_HOLD,
                             \J1 \J2 \J3 \J4 \J5 \J6 \J7
-                            \CondTime:=0.0
+                            \CondTime:=5.0
                             \RampInTime:=0.1
                             \RampOutTime:=0.1
                             \PosCorrGain:=1.0;
