@@ -34,7 +34,7 @@ This configures:
 pip install -r requirements.txt
 
 # Or manually:
-pip install numpy scipy protobuf==3.20.3
+pip install numpy scipy pin protobuf==3.20.3
 ```
 
 ## Usage
@@ -106,6 +106,12 @@ This library is based on [ABB_EGM_Python](https://github.com/rparak/ABB_EGM_Pyth
 - Email: Roman.Parak@outlook.com
 - License: MIT License
 - Repository: https://github.com/rparak/ABB_EGM_Python
+
+**YuMi URDF Model:**
+- Source: [OrebroUniversity/yumi](https://github.com/OrebroUniversity/yumi)
+- Authors: Robert Krug & Todor Stoyanov, AASS Research Center, Orebro University, Sweden
+- License: BSD 2-Clause License
+- File: `src/yumi.urdf`
 
 ## License
 
